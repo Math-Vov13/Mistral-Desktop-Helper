@@ -1,0 +1,11 @@
+[project]
+name = "mistral-desktop-helper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=2.12.2",
+    "griffe>=1.14.0",
+    "mistralai>=1.9.10",
+]
